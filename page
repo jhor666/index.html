@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkBolivia.info | Tu mini página web en minutos</title>
+  <meta name="description" content="Crea tu mini página web profesional con botones hacia tus redes, WhatsApp y catálogo. Ideal para emprendedores bolivianos.">
+  
+  <!-- Estilos básicos -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #003366, #0099cc);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 2rem 1rem;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    p {
+      font-size: 1.1rem;
+      margin: 0.5rem 0;
+    }
+    .botones {
+      margin: 2rem auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 90%;
+      max-width: 400px;
+    }
+    a.boton {
+      background: white;
+      color: #003366;
+      padding: 1rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a.boton:hover {
+      background: #ffcc00;
+      color: #000;
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #e0e0e0;
+    }
+  </style>
+
+  <!-- Facebook Pixel (puedes reemplazar con tu código real) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'TU_PIXEL_ID_AQUI');
+    fbq('track', 'PageView');
+  </script>
+
+</head>
+<body>
+  <header>
+    <h1>🌐 LinkBolivia.info</h1>
+    <p>Tu mini página web con botones hacia tus redes, WhatsApp y catálogo</p>
+    <p><strong>Ideal para emprendedores bolivianos 🚀</strong></p>
+  </header>
+
+  <div class="botones">
+    <a href="https://wa.me/59172597719" class="boton">💬 Solicita tu mini página</a>
+    <a href="https://facebook.com/linkboliviainfo" class="boton">📘 Síguenos en Facebook</a>
+    <a href="https://instagram.com/linkboliviainfo" class="boton">📸 Ver ejemplos en Instagram</a>
+    <a href="mailto:contacto@linkbolivia.info" class="boton">📧 Envíanos un correo</a>
+  </div>
+
+  <footer>
+    <p>Hecho con 💙 por DMB Bolivia</p>
+    <p>EcoDigital • Simple • Boliviano 🇧🇴</p>
+  </footer>
+</body>
+</html>
